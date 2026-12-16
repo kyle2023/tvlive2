@@ -7221,23 +7221,21 @@ CGTN西语,http://ysten.jx.chinamobile.com:8080/PLTV/88888888/224/3221226372/1.m
 CCTV-16 奥林匹克,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226236/index.m3u8?fmt=ts2hls
 CCTV4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226422/index.m3u8
 东方卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226429/index.m3u8?fmt=ts2hls
-东方卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888910/224/3221226429/index.m3u8?fmt=ts2hls
 北京卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226386/index.m3u8?fmt=ts2hls
 北京卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226394/index.m3u8
-四川卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226424/index.m3u8?fmt=ts2hls
 四川卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888910/224/3221226424/index.m3u8?fmt=ts2hls
-山东卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226407/index.m3u8?fmt=ts2hls
 山东卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888910/224/3221226407/index.m3u8?fmt=ts2hls
 广东卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226405/index.m3u8?fmt=ts2hls
-江苏卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226401/index.m3u8?fmt=ts2hls
 江苏卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888910/224/3221226401/index.m3u8?fmt=ts2hls
-浙江卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226404/index.m3u8?fmt=ts2hls
 浙江卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888910/224/3221226404/index.m3u8?fmt=ts2hls
-湖南卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226398/index.m3u8?fmt=ts2hls
 湖南卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888910/224/3221226398/index.m3u8?fmt=ts2hls
 深圳卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226409/index.m3u8?fmt=ts2hls
+天津卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226443/2/index.m3u8?fmt=ts2hls
+重庆卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226446/2/index.m3u8?fmt=ts2hls
+江西卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226463/2/index.m3u8?fmt=ts2hls
+辽宁卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226489/2/index.m3u8?fmt=ts2hls
+贵州卫视4K,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226492/2/index.m3u8?fmt=ts2hls
 BRTV卡酷少儿,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226362/index.m3u8?fmt=ts2hls
-BRTV纪实科教,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225675/index.m3u8
 BRTV纪实科教,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225676/index.m3u8
 BRTV纪实科教,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226365/index.m3u8?fmt=ts2hls
 CCTV-1 综合,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225501/index.m3u8?fmt=ts2hls
