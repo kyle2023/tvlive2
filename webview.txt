@@ -4596,7 +4596,10 @@ i乐山,https://play-hwgy.vzan.com/slowlive/147517797332177132/live.m3u8?vzsign=
 
 乌鲁木齐综合,webview://https://info.hongshannet.cn/h5/live?live_id=28
 乌鲁木齐维语综合,webview://https://info.hongshannet.cn/h5/live?live_id=29
-
+乌鲁木齐综合,http://hls-xjhsy.sobeylive.com/xjwlmqapp2019/xwzh.flv
+乌鲁木齐综合,http://hls-xjhsy.sobeylive.com/xjwlmqapp2019/xwzh.m3u8
+乌鲁木齐维语综合,http://hls-xjhsy.sobeylive.com/xjwlmqapp2019/wy.m3u8
+乌鲁木齐维语综合,http://hls-xjhsy.sobeylive.com/xjwlmqapp2019/wy.flv
 昌吉综合,webview://http://www.cjxww.cn/sy/kds/
 昌吉综合,http://play.xjbzrk.com/live/cjzh.m3u8
 昌吉综合,webview://http://www.cjxww.cn/new/cjwfusion/
@@ -4606,6 +4609,7 @@ i乐山,https://play-hwgy.vzan.com/slowlive/147517797332177132/live.m3u8?vzsign=
 奇台综合,http://117.146.76.46:9090/stream1/m2e2000.m3u8
 奇台综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10017&id=17&page=canvas&live_type=1
 吉木萨尔综合,http://218.31.201.189:9000/shiping1/prog_index.m3u8
+吉木萨尔综合,http://218.31.201.189:9000/api/material/local/mnt/shiping1/prog_index.m3u8
 吉木萨尔综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10015&id=3&page=canvas&live_type=1
 阜康综合,http://120.69.17.15:50002/live/test1.m3u8
 阜康综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10048&id=8&page=canvas&live_type=1
@@ -4641,13 +4645,14 @@ i乐山,https://play-hwgy.vzan.com/slowlive/147517797332177132/live.m3u8?vzsign=
 伊宁维语综合,http://222.81.52.40:9898/out_2/index.m3u8
 伊宁维语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10012&id=56&page=canvas&live_type=1
 霍尔果斯综合,http://117.190.118.174:9090/stream3/hegs.m3u8
+霍尔果斯综合,http://117.190.118.175:9090/stream1/m2e2000.m3u8
 霍尔果斯综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10038&id=29&page=canvas&live_type=1
 
 塔城汉语综合,http://218.84.35.38:3000/m3u8/live/tctv-1/index.m3u8
 塔城哈语综合,http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
 塔城汉语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10066&id=13
 塔城哈语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10131&id=14
-
+塔城市综合,http://p8.vzan.com/218800995/130856439416284792/live.m3u8
 阿勒泰汉语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10132&id=31&page=canvas&live_type=1
 阿勒泰哈语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10132&id=29
 阿勒泰汉语综合,https://play-a2.quklive.com/live/1761213014477022.m3u8
@@ -4676,7 +4681,9 @@ i乐山,https://play-hwgy.vzan.com/slowlive/147517797332177132/live.m3u8?vzsign=
 哈密汉语综合,https://tvpull.hmgbtv.com/hmtv/channel9cd66b3d5d258b2b/playlist.m3u8
 哈密维语综合,https://tvpull.hmgbtv.com/hmtv/channel108259412c6a6711.flv
 哈密维语综合,https://tvpull.hmgbtv.com/hmtv/channel108259412c6a6711/playlist.m3u8
-
+哈密汉语综合,http://stream.hmgbtv.com/hm2/hd/live.m3u8
+哈密维语综合,http://stream.hmgbtv.com/hm2/hd/live.m3u8
+哈密维语综合,http://stream.hmgbtv.com/hm3/hd/live.m3u8
 巴州综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10127&id=24
 巴州蒙语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10127&id=22
 巴州维语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10127&id=21
@@ -4692,7 +4699,9 @@ i乐山,https://play-hwgy.vzan.com/slowlive/147517797332177132/live.m3u8?vzsign=
 阿克苏维语综合,webview://https://web.guangdianyun.tv/tv/2233?uin=3643
 阿克苏党员教育,webview://https://web.guangdianyun.tv/tv/2234?uin=3643
 阿克苏党员教育,webview://https://web.guangdianyun.tv/tv/?id=2234&uin=3643
-
+阿克苏汉语综合,http://lu1.cc/itv/php/gdy1.php?id=akstv1
+阿克苏维语综合,http://lu1.cc/itv/php/gdy1.php?id=akstv2
+阿克苏党员教育,http://lu1.cc/itv/php/gdy1.php?id=akstv3
 喀什汉语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10137&id=14
 喀什维语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10137&id=13
 喀什汉语综合,http://222.80.82.206:9300/hls/live/kstv1.m3u8
@@ -4718,13 +4727,16 @@ i乐山,https://play-hwgy.vzan.com/slowlive/147517797332177132/live.m3u8?vzsign=
 博州汉语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10134&id=24&page=canvas&live_type=1
 博州蒙语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10134&id=23&page=canvas&live_type=1
 博州维语综合,webview://https://st-app.xjmty.com/video/videojs/index?site_id=10134&id=22&page=canvas&live_type=1
-
+博州汉语综合,http://120.204.20.48/tv.boznews.cn/live/bttv1.m3u8
+博州蒙语综合,http://120.204.20.48/tv.boznews.cn/live/bttv3.m3u8
 克州综合,webview://https://pl1.cloud.dayang.com.cn/live/10062_M8PEWJ.m3u8
 克州综合,webview://https://st-app.xjmty.com/video/videojs/index?id=4&qq_aio_chat_type=3&site_id=10142&live_type=1&page=canvas
 
 兵团卫视,webview://https://www.btzx.com.cn/special/bofang/btzxjmd/index.shtml
 兵团卫视,webview://https://www.btzx.com.cn/2024new/new_zhibo/index.shtml
 兵团四师可克达拉综合,http://test5.btzx.com.cn/live/kkdl.stream/playlist.m3u8
+兵团四师可克达拉综合,http://test5.btzx.com.cn/live/kkdl.stream.flv
+兵团四师可克达拉综合,rtmp://liveout.btzx.com.cn/62ds9e/4nxdih
 兵团五师综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8
 兵团五师综合,https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8
 兵团五师综合,https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8
@@ -4732,10 +4744,18 @@ i乐山,https://play-hwgy.vzan.com/slowlive/147517797332177132/live.m3u8?vzsign=
 兵团七师胡杨河综合,https://liveout.btzx.com.cn:443/ybtkau/078syl.m3u8
 兵团九师,https://liveout.btzx.com.cn/3pyc0h/dbfvwu.m3u8
 兵团十师北屯综合,http://test5.btzx.com.cn/live/10TV.stream/playlist.m3u8
+兵团十二师,http://liveout.btzx.com.cn/62ds9e/454mm6.m3u8
+兵团十二师,http://liveout.btzx.com.cn/62ds9e/454mm6.flv
 兵团十三师新星综合,http://test5.btzx.com.cn/live/13TV.stream/playlist.m3u8
 兵团十三师新星综合,http://test5.btzx.com.cn:80/live/13TV.stream/playlist.m3u8
 兵团十四师昆玉综合,http://test5.btzx.com.cn/live/14TV.stream/playlist.m3u8
-
+图木舒克综合,http://test5.btzx.com.cn/live/disanshi.stream/playlist.m3u8
+图木舒克综合,http://test5.btzx.com.cn/live/disanshi.stream.flv
+图木舒克综合,rtmp://test5.btzx.com.cn/live/disanshi.stream
+巴里坤哈语,http://p8.vzan.com/218800995/549461817144600590/live.m3u8
+裕民汉语综合,http://117.190.130.4:8081/out_1/index.m3u8
+裕民哈语综合,http://117.190.130.4:8081/out_2/index.m3u8
+拜城综合,http://202.107.188.141:5002/baicheng1_hdcq.m3u8?token=guoziyun
 
 港澳台,#genre#
 Cinemax经典,http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/mono.m3u8
